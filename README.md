@@ -80,7 +80,7 @@ The LED is connected to digital pin 9, which supports PWM, and GND.
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/S-Takahashi175/Finger_Controlled_LED
 ```
 
 ### 2. Install Python Dependencies
